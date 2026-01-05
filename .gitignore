@@ -1,0 +1,33 @@
+# Environment
+.env
+.env.local
+
+# Docker
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+
+# Vendor directories (if using Composer)
+vendor/
+
+# Node modules
+node_modules/
+
+# Docker volumes
+db_data/
